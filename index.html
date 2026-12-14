@@ -5,7 +5,7 @@ description: Contemporary abstract acrylic paintings by Austin artist Robert Gra
 og_image: /assets/images/aurum-rising.jpg
 og_image_alt: Aurum Rising, abstract acrylic painting by Robert Grantham
 css: /assets/css/home.css
-exhibition_until: 2026-12-09
+exhibition_until: 2027-01-14   # banner hides after the show closes Jan 13, 2027
 ---
 <section class="home-hero wrapper">
   <div class="home-hero__copy">
@@ -22,20 +22,20 @@ exhibition_until: 2026-12-09
 
   <figure class="home-hero__visual">
     <a href="{{ '/portfolio/aurum-rising/' | relative_url }}">
-      <img src="{{ '/assets/images/aurum-rising.jpg' | relative_url }}" srcset="{{ '/assets/images/work-aurum-rising-900.jpg' | relative_url }} 900w, {{ '/assets/images/work-aurum-rising-1280.jpg' | relative_url }} 1280w" sizes="(max-width: 640px) 92vw, 560px" alt="Aurum Rising, an abstract acrylic painting by Robert Grantham" width="1280" height="1600" decoding="async" fetchpriority="high">
+      <img src="{{ '/assets/images/aurum-rising.jpg' | relative_url }}" srcset="{{ '/assets/images/work-aurum-rising-900-800.jpg' | relative_url }} 640w, {{ '/assets/images/aurum-rising.jpg' | relative_url }} 770w, {{ '/assets/images/work-aurum-rising-900.jpg' | relative_url }} 1280w" sizes="(max-width: 640px) 92vw, 560px" alt="Aurum Rising, an abstract acrylic painting by Robert Grantham" width="1280" height="1600" decoding="async" fetchpriority="high">
     </a>
-    <figcaption><em>Aurum Rising</em>, 2026 · Acrylic on canvas · 24×30×1.5 in · Available, $1,850 · <a href="{{ '/portfolio/aurum-rising/' | relative_url }}">View artwork details</a></figcaption>
+    <figcaption><em>Aurum Rising</em>, 2026 · Acrylic on canvas · 24×30×1.5 in · Available, $925 · <a href="{{ '/portfolio/aurum-rising/' | relative_url }}">View artwork details</a></figcaption>
   </figure>
 </section>
 
 {% assign now_ts = site.time | date: '%s' | plus: 0 %}
 {% assign until_ts = page.exhibition_until | date: '%s' | plus: 0 %}
 {% if now_ts < until_ts %}
-<section class="exhibition-banner wrapper" aria-label="Upcoming exhibition">
+<section class="exhibition-banner wrapper" aria-label="Current exhibition">
   <div class="exhibition-banner__inner">
-    <p class="tag">Upcoming exhibition</p>
-    <h2>December 2026 Group Exhibition</h2>
-    <p>Opening December 8 at Northwest Hills United Methodist Church, Austin. <a href="{{ '/portfolio/' | relative_url }}">See the work on view</a></p>
+    <p class="tag">On view now · through January 13, 2027</p>
+    <h2>LUX: Grace and Gravity</h2>
+    <p>Northwest Hills Art Gallery, Northwest Hills United Methodist Church, 7050 Village Center Drive, Austin. Featuring Tatiana Nikolova-Houston, PhD, with Robert Grantham as guest artist. Gallery hours Mon–Thu 9am–4pm, Sun 9am–12pm. <a href="{{ '/portfolio/' | relative_url }}">See the work on view</a></p>
   </div>
 </section>
 {% endif %}
