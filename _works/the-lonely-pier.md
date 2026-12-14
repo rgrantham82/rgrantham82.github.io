@@ -20,7 +20,7 @@ image_w: 1600
 image_h: 1600
 alt: "The Lonely Pier — square acrylic seascape in deep blues, a dark pier on cross-braced pilings reaching from the left edge, its reflection broken across the water, a wave curling toward the right, three birds, and a bank of cloud over a pale horizon"
 
-note: "Unique original. COA included. Price includes Austin delivery and hanging. Three-payment plan available. Shipping quoted separately. Exhibited: Northwest Hills UMC group exhibition, December 2026."
+note: "Sold. COA included. Commissions in a related scale and palette are available."
 permalink: /portfolio/the-lonely-pier/
 description: "The Lonely Pier — a 12×12×1.5 inch original acrylic seascape on canvas by Austin artist Robert Grantham. Sold."
 ---

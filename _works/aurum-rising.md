@@ -9,8 +9,8 @@ series: "Conjunctions"
 order: 1
 featured: false 
 status: "Available"
-price: "$1,855"
-price_usd: 1855
+price: "$925"
+price_usd: 925
 size: "24×30×1.5 in"
 medium: "Acrylic on canvas"
 finish: "Matte varnish"
@@ -25,7 +25,7 @@ alt: "Aurum Rising — acrylic on canvas with a luminous gold seam against dark 
 
 note: "Unique original. COA included. Price includes Austin delivery and hanging. Three-payment plan available. Shipping quoted separately."
 permalink: /portfolio/aurum-rising/
-description: "Aurum Rising — a 24×30×1.5 inch original acrylic painting by Austin artist Robert Grantham. $1,855. Available."
+description: "Aurum Rising — a 24×30×1.5 inch original acrylic painting by Austin artist Robert Grantham. $925. Available."
 ---
 
 Aurum Rising is built around a simple proposition: darkness isn’t a void, it’s a surface—and surfaces can be split. The gold line reads like a fissure, a breach, or a passage. I let the matte black act as a kind of silence so the metallic light can behave like light, not decoration.
