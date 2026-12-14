@@ -198,8 +198,7 @@ exhibitions:
     role: guest artist
     runs: 2026-12-01 to 2027-01-13
     reception: 2026-12-13 12:00-13:30
-    # Robert's works on view, at Linear-Inch prices. A new 24×30 Magnolia
-    # Canticle also hangs; add it here once titled.
+    # Robert's seven works on view (confirmed Dec 14, 2026), at Linear-Inch prices.
     works:
       - {title: "Aurum Rising",                   inventory_id: RGA-AR-2026-01,      size: "24×30", price: 925}
       - {title: "Conjunction at the Red Shore",   inventory_id: RGA-CRS-2026-01,     size: "20×24", price: 750}
@@ -207,3 +206,4 @@ exhibitions:
       - {title: "Conjunction at the Interchange", inventory_id: RGA-CINTCHG-2026-01, size: "12×12", price: 425}
       - {title: "Magnolia Canticle, No. 3",       inventory_id: RGA-MC3-2026-01,     size: "16×20", price: 625}
       - {title: "Magnolia Canticle, No. 4",       inventory_id: RGA-MC4-2026-01,     size: "16×20", price: 625}
+      - {title: "Red Conjunction under Stress",   inventory_id: RGA-RCUS-2026-01,    size: "12×12", price: 425}

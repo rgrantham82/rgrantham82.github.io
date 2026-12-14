@@ -72,6 +72,7 @@ sections:
         medium: "Acrylic on canvas"
         inventory_id: "RGA-RCUS-2026-01"
         status: "Available"
+        url: /portfolio/red-conjunction-under-stress/
       - plate: 8
         title: "The Five Body Problem"
         year: 2026
@@ -79,6 +80,7 @@ sections:
         medium: "Acrylic on Da Vinci panel, matte varnish"
         inventory_id: "RGA-TFBP-2026-01"
         status: "Available"
+        url: /portfolio/the-five-body-problem/
       - plate: 9
         title: "Conjunction at the Golden Passage"
         year: 2026
