@@ -9,22 +9,17 @@
 # Contact: robertgrantham40@gmail.com, 512-200-3563,
 #          rgrantham82.github.io, Instagram @robertgranthamart
 
-# NOTE (2026-11-12): the ladder below was aligned to the October 2026 catalog
-# price schedule — the site was publishing three different prices for the same
-# sizes (the September ladder here, the _works front matter, and the catalog),
-# and the trade page's bands were a fifth. The catalog is the newest published
-# schedule and the one the December show checklist uses, so it wins. The
-# September ladder is preserved in git history, not here.
-# The catalog schedule is nearly flat per square inch (~$2.57–2.58), which is
-# why the old per-size discount curve in the 30x40 derivation no longer applies.
+# NOTE (2026-12-13): the ladder is now the Linear-Inch Edition, the same
+# schedule printed in the December 2026 catalog: $17.25 per linear inch
+# (width + height), rounded. It replaces the October 2026 per-square-inch
+# schedule everywhere on the site. Older ladders live in git history.
 
-effective: 2026-10-01
+effective: 2026-11-30
+pricing_basis: linear inch
+rate_per_linear_in: 17.25
 previous_ladder:
-  name: base tier
-  retired: 2026-09-16
-  note: >-
-    The exhibition tier was scheduled for 2026-12-01 and took effect early
-    when Saatchi listings moved to it on 2026-09-16.
+  name: October 2026 catalog schedule (per square inch)
+  retired: 2026-11-30
 
 currency: USD
 depth_in: 1.5          # every rung assumes 1.5 in cradled or stretched depth
@@ -36,56 +31,140 @@ sales_tax:
   note: Tax is added to the listed price, not included in it.
 
 ladder:
+  - size: "6×6"
+    width_in: 6
+    height_in: 6
+    linear_in: 12
+    price: 200
+  - size: "8×8"
+    width_in: 8
+    height_in: 8
+    linear_in: 16
+    price: 275
   - size: "8×10"
     width_in: 8
     height_in: 10
-    sq_in: 80
-    price: 205
-    rate_per_sq_in: 2.563
+    linear_in: 18
+    price: 300
+  - size: "10×10"
+    width_in: 10
+    height_in: 10
+    linear_in: 20
+    price: 350
+  - size: "9×12"
+    width_in: 9
+    height_in: 12
+    linear_in: 21
+    price: 350
   - size: "12×12"
     width_in: 12
     height_in: 12
-    sq_in: 144
-    price: 370
-    rate_per_sq_in: 2.569
+    linear_in: 24
+    price: 425
+  - size: "11×14"
+    width_in: 11
+    height_in: 14
+    linear_in: 25
+    price: 425
+  - size: "12×16"
+    width_in: 12
+    height_in: 16
+    linear_in: 28
+    price: 475
+  - size: "14×18"
+    width_in: 14
+    height_in: 18
+    linear_in: 32
+    price: 550
+  - size: "16×16"
+    width_in: 16
+    height_in: 16
+    linear_in: 32
+    price: 550
   - size: "16×20"
     width_in: 16
     height_in: 20
-    sq_in: 320
-    price: 825
-    rate_per_sq_in: 2.578
+    linear_in: 36
+    price: 625
+  - size: "20×20"
+    width_in: 20
+    height_in: 20
+    linear_in: 40
+    price: 700
+  - size: "18×24"
+    width_in: 18
+    height_in: 24
+    linear_in: 42
+    price: 725
   - size: "20×24"
     width_in: 20
     height_in: 24
-    sq_in: 480
-    price: 1235
-    rate_per_sq_in: 2.573
-    note: >-
-      Raised from $950 on 2026-09-16 because both 20×24s were already
-      published at $1,000; raised again to the October 2026 catalog figure
-      on 2026-11-12.
+    linear_in: 44
+    price: 750
+  - size: "24×24"
+    width_in: 24
+    height_in: 24
+    linear_in: 48
+    price: 825
+  - size: "22×28"
+    width_in: 22
+    height_in: 28
+    linear_in: 50
+    price: 875
   - size: "24×30"
     width_in: 24
     height_in: 30
-    sq_in: 720
-    price: 1855
-    rate_per_sq_in: 2.576
+    linear_in: 54
+    price: 925
+  - size: "24×36"
+    width_in: 24
+    height_in: 36
+    linear_in: 60
+    price: 1050
+  - size: "30×30"
+    width_in: 30
+    height_in: 30
+    linear_in: 60
+    price: 1050
   - size: "30×40"
     width_in: 30
     height_in: 40
-    sq_in: 1200
-    price: 3100
-    rate_per_sq_in: 2.583
-    note: >-
-      Now a published catalog rung (October 2026); the old derivation from
-      the 24×30 rate no longer applies — the schedule runs nearly flat at
-      about $2.58 per square inch.
+    linear_in: 70
+    price: 1200
+  - size: "36×36"
+    width_in: 36
+    height_in: 36
+    linear_in: 72
+    price: 1250
+  - size: "36×48"
+    width_in: 36
+    height_in: 48
+    linear_in: 84
+    price: 1450
+  - size: "40×50"
+    width_in: 40
+    height_in: 50
+    linear_in: 90
+    price: 1550
+  - size: "48×48"
+    width_in: 48
+    height_in: 48
+    linear_in: 96
+    price: 1650
+  - size: "40×60"
+    width_in: 40
+    height_in: 60
+    linear_in: 100
+    price: 1750
+  - size: "48×60"
+    width_in: 48
+    height_in: 60
+    linear_in: 108
+    price: 1850
 
 new_size_rule: >-
-  For a size not on the ladder, multiply its square inches by the rate of the
-  nearest listed size, take 10% off that rate for every full 200 square inches
-  of difference, then round up: to the nearest $10 below $500, to the nearest
-  $25 at $500 and above.
+  For a size not on the ladder, add width and height in inches, multiply by
+  $17.25, and round to a clean figure in line with the neighboring rungs.
 
 exceptions: []   # Red Shore's former $1,400 Saatchi figure included shipping; its artwork price is $1,000.
 
@@ -94,6 +173,9 @@ venues:
     commission: 0.40          # of the artwork price, excluding shipping
     pricing: all-in           # listed price = artwork price + Saatchi-calculated shipping
     packaging_paid_by: artist
+    # NOTE (2026-12-13): the figures below are the September 2026 Saatchi
+    # listings, kept for history. Saatchi artwork prices should be updated to
+    # the Linear-Inch ladder above so the one-price rule holds there too.
     listed_2026_09_16:        # as shown on saatchiart.com/robertgrantham
       - {size: "12×12", artwork_price: 385,  listed: 425,  shipping: 40}
       - {size: "16×20", artwork_price: 700,  listed: 865,  shipping: 165}
@@ -110,34 +192,18 @@ venues:
 
 exhibitions:
   nwhumc_2026:
-    title: Northwest Hills UMC group exhibition
-    month: 2026-12
-    wall_ft: "13 to 15"
-    # NOTE (2026-11-12): this work list predates the current arrangement
-    # (7 of Bobby's + 5 of Tatiana's, per the December show checklist).
-    # Prices below were updated to the October 2026 catalog schedule; the
-    # list itself still needs Tatiana's five works once confirmed.
+    title: "LUX: Grace and Gravity"
+    venue: Northwest Hills Art Gallery, Northwest Hills United Methodist Church, 7050 Village Center Drive, Austin
+    featured_artist: Tatiana Nikolova-Houston, PhD
+    role: guest artist
+    runs: 2026-12-01 to 2027-01-13
+    reception: 2026-12-13 12:00-13:30
+    # Robert's works on view, at Linear-Inch prices. A new 24×30 Magnolia
+    # Canticle also hangs; add it here once titled.
     works:
-      - {order: 1,  title: "30×40, title to come",            inventory_id: "",                    size: "30×40", price: 3100}
-      - {order: 2,  title: "Conjunction at the Interchange",   inventory_id: RGA-CINTCHG-2026-01,   size: "12×12", price: 370}
-      - {order: 3,  title: "24×30, title to come",             inventory_id: "",                    size: "24×30", price: 1855}
-      - {order: 4,  title: "Aurum Rising",                     inventory_id: RGA-AR-2026-01,        size: "24×30", price: 1855}
-      - {order: 5,  title: "Conjunction of the Black Sun",     inventory_id: RGA-CBS-2026-01,       size: "20×24", price: 1235}
-      - {order: 6,  title: "Conjunction at the Red Shore",     inventory_id: RGA-CRS-2026-01,       size: "20×24", price: 1235}
-      - {order: 7,  title: "Magnolia Canticle, No. 3",         inventory_id: RGA-MC3-2026-01,       size: "16×20", price: 825}
-      - {order: 8,  title: "Magnolia Canticle, No. 4",         inventory_id: RGA-MC4-2026-01,       size: "16×20", price: 825}
-      - {order: 9,  title: "Conjunction at the Golden Passage", inventory_id: RGA-CAGP-2026-01,     size: "16×20", price: 825}
-      - {order: 10, title: "Untitled Conjunctions, No. 2",     inventory_id: RGA-UC2-2026,          size: "8×10",  price: 205}
-      - {order: 11, title: "8×10, title to come",              inventory_id: "",                    size: "8×10",  price: 205}
-      - {order: 12, title: "8×10, title to come",              inventory_id: "",                    size: "8×10",  price: 205}
-    if_all_sell:
-      gross: 12740
-      venue_commission: 2548
-      artist_net: 10192
-    alternates_if_wall_is_15_ft:
-      - {title: "Blue Conjunction under Stress", size: "12×12", price: 370}
-      - {title: "Red Conjunction under Stress",  size: "12×12", price: 370}
-    with_alternates:
-      gross: 13480
-      venue_commission: 2696
-      artist_net: 10784
+      - {title: "Aurum Rising",                   inventory_id: RGA-AR-2026-01,      size: "24×30", price: 925}
+      - {title: "Conjunction at the Red Shore",   inventory_id: RGA-CRS-2026-01,     size: "20×24", price: 750}
+      - {title: "Conjunction of the Black Sun",   inventory_id: RGA-CBS-2026-01,     size: "20×24", price: 750}
+      - {title: "Conjunction at the Interchange", inventory_id: RGA-CINTCHG-2026-01, size: "12×12", price: 425}
+      - {title: "Magnolia Canticle, No. 3",       inventory_id: RGA-MC3-2026-01,     size: "16×20", price: 625}
+      - {title: "Magnolia Canticle, No. 4",       inventory_id: RGA-MC4-2026-01,     size: "16×20", price: 625}

@@ -3,17 +3,17 @@
 # the same record; update both together when a work sells or a new plate is added.
 # NOTE: every work needs a `size` value. Liquid's `.size` on a hash returns the
 # number of keys when the field is missing, which is how a stray "4" appeared.
-edition: "October 2026"
+edition: "December 2026"
 pdf: /assets/docs/Robert_Grantham_Art_Catalog_2025-2026.pdf
-pdf_size: "4 MB"
+pdf_size: "5 MB"
 pdf_label: "Robert_Grantham_Art_Catalog_2025-2026.pdf"
 cover: /assets/images/catalog-cover.jpg
-plates: 21
-pages: 17
+plates: 23
+pages: 18
 sections:
   - name: "Conjunctions"
     blurb: "Acrylic and mixed-media abstractions organized around orbs, haloes, and alignments."
-    plates: "1–7"
+    plates: "1–9"
     works:
       - plate: 1
         title: "Aurum Rising"
@@ -72,12 +72,28 @@ sections:
         medium: "Acrylic on canvas"
         inventory_id: "RGA-RCUS-2026-01"
         status: "Available"
+      - plate: 8
+        title: "The Five Body Problem"
+        year: 2026
+        size: "10 × 10 × 0.75 in"
+        medium: "Acrylic on Da Vinci panel, matte varnish"
+        inventory_id: "RGA-TFBP-2026-01"
+        status: "Available"
+      - plate: 9
+        title: "Conjunction at the Golden Passage"
+        year: 2026
+        size: "16 × 20 × 1.5 in"
+        orientation: "portrait"
+        medium: "Acrylic on MiMiK recycled-PET canvas, Gamblin Gamvar matte varnish"
+        inventory_id: "RGA-CAGP-2026-01"
+        status: "Available"
+        url: /portfolio/conjunction-at-the-golden-passage/
 
   - name: "Magnolia Canticle"
     blurb: "Hand-lettered calligraphy paired with painted magnolia and landscape imagery."
-    plates: "8–12"
+    plates: "10–14"
     works:
-      - plate: 8
+      - plate: 10
         title: "Magnolia Canticle, No. 1"
         year: 2025
         size: "16 × 20 × 1.5 in"
@@ -85,7 +101,7 @@ sections:
         medium: "Acrylic on canvas, matte varnish"
         inventory_id: "RGA-MC1-2025-01"
         status: "Private collection"
-      - plate: 9
+      - plate: 11
         title: "Magnolia Canticle, No. 2"
         year: 2026
         size: "16 × 20 × 1.5 in"
@@ -93,7 +109,7 @@ sections:
         medium: "Acrylic on canvas, matte varnish"
         inventory_id: "RGA-MC2-2026-01"
         status: "Private collection"
-      - plate: 10
+      - plate: 12
         title: "Magnolia Canticle, No. 3"
         year: 2026
         size: "16 × 20 × 1.5 in"
@@ -102,7 +118,7 @@ sections:
         inventory_id: "RGA-MC3-2026-01"
         status: "Available"
         url: /portfolio/magnolia-canticle-no-3/
-      - plate: 11
+      - plate: 13
         title: "Magnolia Canticle, No. 4"
         year: 2026
         size: "16 × 20 × 1.5 in"
@@ -111,7 +127,7 @@ sections:
         inventory_id: "RGA-MC4-2026-01"
         status: "Available"
         url: /portfolio/magnolia-canticle-no-4/
-      - plate: 12
+      - plate: 14
         title: "Magnolia Canticle, No. 5"
         year: 2026
         size: "8 × 10 × 0.625 in"
@@ -122,16 +138,16 @@ sections:
 
   - name: "Independent Works"
     blurb: "Work outside the named series: icons, a whale, and square horizon paintings."
-    plates: "13–19"
+    plates: "15–21"
     works:
-      - plate: 13
+      - plate: 15
         title: "Virgin Mary"
         year: 2026
         size: "12 × 12 × 1.5 in"
         medium: "Acrylic on canvas, matte varnish"
         inventory_id: "RGA-VM-2026-01"
         status: "Private collection"
-      - plate: 14
+      - plate: 16
         title: "Neon Cetacean"
         year: 2026
         size: "16 × 20 × 0.625 in"
@@ -140,7 +156,7 @@ sections:
         inventory_id: "RGA-NC-2026-01"
         status: "Private collection"
         url: /portfolio/neon-cetacean/
-      - plate: 15
+      - plate: 17
         title: "The Lonely Pier"
         year: 2026
         size: "12 × 12 × 1.5 in"
@@ -148,21 +164,21 @@ sections:
         inventory_id: "RGA-TLP-2026-01"
         status: "Private collection"
         url: /portfolio/the-lonely-pier/
-      - plate: 16
+      - plate: 18
         title: "Land ho!"
         year: 2026
         size: "12 × 12 × 1.5 in"
         medium: "Acrylic on canvas, matte varnish"
         inventory_id: "RGA-LH-2026-01"
         status: "Private collection"
-      - plate: 17
+      - plate: 19
         title: "Heat at Dusk"
         year: 2026
         size: "12 × 12 × 0.625 in"
         medium: "Acrylic on canvas, Liquitex matte varnish"
         inventory_id: "RGA-HAD-2026-01"
         status: "Private collection"
-      - plate: 18
+      - plate: 20
         title: "Enjoying a Good Read"
         year: 2026
         size: "8 × 10 × 0.625 in"
@@ -170,7 +186,7 @@ sections:
         medium: "Acrylic on canvas, matte varnish"
         inventory_id: "RGA-EAGR-2026-01"
         status: "Private collection"
-      - plate: 19
+      - plate: 21
         title: "Our Lady of Perpetual Deadlines"
         year: 2026
         size: "6 × 6 × 0.78 in"
@@ -180,15 +196,15 @@ sections:
 
   - name: "Lettering & Works on Paper"
     blurb: "Where the practice began: blackletter, wildstyle, and calligraffiti on paper."
-    plates: "20–21"
+    plates: "22–23"
     works:
-      - plate: 20
+      - plate: 22
         title: "In Love"
         year: 2025
         size: "8 × 11 in"
         medium: "Acrylic and ink on paper"
         status: "Private collection"
-      - plate: 21
+      - plate: 23
         title: "Have Hope"
         year: 2025
         size: "8 × 11 in"
