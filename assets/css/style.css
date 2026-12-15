@@ -37,6 +37,13 @@ a:hover { text-decoration: underline; }
   --radius: 16px;
   --max: 1100px;
   --pad: 20px;
+  --header-height: 4.75rem; /* sticky header; used to offset sticky sidebars */
+
+  /* Aliases so page stylesheets that ask for --ink / --line get the theme
+     colors (they were undefined, so light-mode fallbacks leaked into dark mode) */
+  --ink: var(--fg);
+  --line: var(--border);
+  --accent-text: #8a6d14; /* gold dark enough for text on white (about 4.9:1) */
 }
 
 @media (prefers-color-scheme: dark){
@@ -47,30 +54,10 @@ a:hover { text-decoration: underline; }
     --border: rgba(246,247,251,.14);
     --card: rgba(246,247,251,.06);
     --shadow: 0 10px 40px rgba(0,0,0,.35);
+    --accent-text: #d4af37;
   }
 }
 
-@media (max-width: 480px) {
-  .brand-tagline { display: none; }
-}
-.brand-text {
-  display: flex;
-  flex-direction: column;
-  line-height: 1.2;
-}
-
-.brand-tagline {
-  font-size: 0.8rem;
-  font-style: italic;
-  font-weight: 400;
-  opacity: 0.8;
-}
-.site-tagline {
-  font-size: 1.05rem;
-  font-style: italic;
-  opacity: 0.85;
-  margin: 0.25rem 0 0;
-}
 .wrapper{
   max-width: var(--max);
   margin: 0 auto;
@@ -114,7 +101,7 @@ a:hover { text-decoration: underline; }
   background: var(--fg);
   color: var(--bg);
   text-decoration: none;
-  font-weight: 650;
+  font-weight: 700;
   letter-spacing: .01em;
 }
 
@@ -165,19 +152,22 @@ a:hover { text-decoration: underline; }
 }
 
 .brand-text{
-  display: inline-flex;
+  display: flex;
   flex-direction: column;
   min-width: 0;
+  line-height: 1.2;
 }
 
 .brand-title{
-  font-weight: 750;
+  font-weight: 700;
   letter-spacing: .02em;
   line-height: 1.1;
 }
 
 .brand-tagline{
   color: var(--muted);
+  font-style: italic;
+  font-weight: 400;
   font-size: 12px;
   line-height: 1.2;
   margin-top: 2px;
@@ -192,7 +182,7 @@ a:hover { text-decoration: underline; }
   border: 1px solid var(--border);
   background: var(--card);
   color: var(--fg);
-  font-weight: 650;
+  font-weight: 700;
 }
 
 #nav-list{
@@ -313,7 +303,7 @@ p{ margin: 0 0 16px; color: var(--muted); }
   background: var(--card);
   border-radius: 999px;
   font-size: 12px;
-  font-weight: 650;
+  font-weight: 700;
   color: var(--fg);
 }
 
@@ -423,7 +413,7 @@ p{ margin: 0 0 16px; color: var(--muted); }
 .work-card__placeholder span {
   max-width: 15ch;
   font-size: .82rem;
-  font-weight: 650;
+  font-weight: 700;
   letter-spacing: .05em;
   text-transform: uppercase;
 }
@@ -439,7 +429,7 @@ p{ margin: 0 0 16px; color: var(--muted); }
   margin: 0 0 .4rem;
   color: var(--fg);
   font-size: .74rem;
-  font-weight: 750;
+  font-weight: 700;
   letter-spacing: .08em;
   text-transform: uppercase;
 }
@@ -459,7 +449,7 @@ p{ margin: 0 0 16px; color: var(--muted); }
 .work-card__price {
   margin-top: .6rem;
   color: var(--fg);
-  font-weight: 750;
+  font-weight: 700;
 }
 
 .work-card__desc {
@@ -499,3 +489,22 @@ p{ margin: 0 0 16px; color: var(--muted); }
     transition: none;
   }
 }
+
+/* Large call-to-action button (was repeated inline on Services and Portraiture) */
+.btn--lg{
+  padding: 1.25rem 2.5rem;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+}
+.eyebrow-tag{
+  text-transform: uppercase;
+  letter-spacing: .1em;
+  font-size: .85rem;
+  font-weight: 600;
+}
+.lede--wide{
+  font-size: 1.25rem;
+  max-width: 700px;
+  line-height: 1.6;
+}
+.btn--block{ width: 100%; }

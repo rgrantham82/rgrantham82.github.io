@@ -93,7 +93,7 @@
 }
 
 .text-link {
-  font-weight: 650;
+  font-weight: 700;
   white-space: nowrap;
   border-bottom: 1px solid var(--border);
 }
@@ -123,7 +123,7 @@
 .catalog-group__range {
   margin: 0;
   font-size: 13px;
-  font-weight: 650;
+  font-weight: 700;
   color: var(--muted);
 }
 
@@ -144,14 +144,14 @@
 
 .plate__no {
   font-variant-numeric: tabular-nums;
-  font-weight: 650;
+  font-weight: 700;
   color: var(--muted);
 }
 
 .plate__title {
   margin: 0;
   font-size: 17px;
-  font-weight: 650;
+  font-weight: 700;
   color: var(--fg);
 }
 
@@ -171,7 +171,7 @@
   border: 1px solid var(--border);
   border-radius: 999px;
   font-size: 12px;
-  font-weight: 650;
+  font-weight: 700;
   white-space: nowrap;
 }
 

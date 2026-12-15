@@ -1,63 +1,197 @@
-@import url('/assets/css/page.css');
 
-.portrait-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.1fr) minmax(280px, 0.9fr);
-  gap: 22px;
-  align-items: start;
+
+/* moved from inline <style> in portraiture.html */
+.portrait-hero {
+  padding: 6rem 0 3rem;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 4rem;
 }
 
-.portrait-copy .lede {
-  max-width: 62ch;
+.portrait-title {
+  font-size: clamp(3rem, 6vw, 4.5rem);
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
 }
 
-.hero-actions {
+.portrait-split {
   display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 14px;
+  flex-direction: column;
+  gap: 4rem;
+  margin-bottom: 6rem;
 }
 
-.portrait-figure {
+@media (min-width: 860px) {
+  .portrait-split {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .portrait-sidebar {
+    flex: 1;
+    position: sticky;
+    top: calc(var(--header-height) + 1.5rem);
+  }
+
+  .portrait-main {
+    flex: 1.5;
+  }
+}
+
+.portrait-image-wrapper {
+  background: var(--card);
+  border: 1px solid var(--border);
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.portrait-image-wrapper img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+.portrait-caption {
+  font-size: 0.95rem;
+  color: var(--muted);
+  line-height: 1.6;
+  border-left: 3px solid var(--fg);
+  padding-left: 1rem;
+  margin-top: 1.5rem;
+}
+
+.content-block {
+  margin-bottom: 4rem;
+}
+
+.content-block h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.5rem;
+}
+
+.content-block p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: 1.25rem;
+  color: var(--muted);
+}
+
+.philosophical-callout {
+  border-left: 4px solid var(--fg);
+  padding-left: 1.5rem;
+  font-style: italic;
+  margin: 2.5rem 0;
+  font-size: 1.35rem;
+  color: var(--fg);
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+/* Commissioned work: image sits on top of a catalogue placard */
+.commission-figure {
+  margin: 2rem 0 0;
+}
+
+.commission-figure .portrait-image-wrapper {
+  margin-bottom: 0;
+}
+
+.commission-placard {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.4rem 1.5rem;
+  margin: 0;
+  padding: 1.25rem 1.5rem;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-top: 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.commission-placard dt {
+  color: var(--muted);
+}
+
+.commission-placard dd {
+  margin: 0;
+  color: var(--fg);
+}
+
+/* Byzantine method: four stages of one portrait, in sequence */
+.stage-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  margin: 2rem 0 2.5rem;
+}
+
+.stage-figure {
   margin: 0;
 }
 
-.portrait-figure img {
-  display: block;
+.stage-figure img {
   width: 100%;
   height: auto;
-  border-radius: 14px;
-  border: 1px solid var(--line);
-  background: rgba(255,255,255,0.04);
+  display: block;
+  border: 1px solid var(--border);
 }
 
-.portrait-figure figcaption {
-  margin-top: 10px;
-  font-size: 0.96rem;
+.stage-figure figcaption {
+  margin-top: 0.6rem;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--muted);
 }
 
-.portrait-figure.image-missing {
-  display: none;
+.stage-figure figcaption strong {
+  display: block;
+  color: var(--fg);
 }
 
-.portrait-panels,
-.portrait-requirements {
+.requirements-grid {
   display: grid;
-  gap: 16px;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
 }
 
-.portrait-requirements {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  margin-top: 6px;
-}
-
-.portrait-list li + li {
-  margin-top: 6px;
-}
-
-@media (max-width: 900px) {
-  .portrait-grid,
-  .portrait-requirements {
-    grid-template-columns: 1fr;
+@media (min-width: 640px) {
+  .requirements-grid {
+    grid-template-columns: 1fr 1fr;
   }
+}
+
+.req-card {
+  background: var(--card);
+  padding: 2rem;
+  border: 1px solid var(--border);
+}
+
+.req-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.75rem;
+  color: var(--fg);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.req-card p {
+  font-size: 0.95rem;
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.portrait-cta-box {
+  background: var(--card);
+  padding: 3rem;
+  border: 1px solid var(--border);
+  text-align: center;
+  margin-top: calc(var(--header-height) + 1.5rem);
 }
