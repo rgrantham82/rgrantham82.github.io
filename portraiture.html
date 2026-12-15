@@ -2,212 +2,17 @@
 layout: default
 title: Portraiture
 description: "Portrait commissions by Robert Grantham — acrylic portraits, including memorial work, built dark to light in the Byzantine manner."
-css: /assets/css/portraiture.css
+css: /assets/css/page.css
+styles: [/assets/css/portraiture.css]   # page.css first, same cascade as the old @import, but loaded in parallel
 permalink: /portraiture.html
 image: /assets/images/self-portrait-commission-demo.webp
 og_image: /assets/images/self-portrait-commission-demo.webp
 ---
 
-<style>
-  .portrait-hero {
-    padding: 6rem 0 3rem;
-    border-bottom: 1px solid var(--border);
-    margin-bottom: 4rem;
-  }
-
-  .portrait-title {
-    font-size: clamp(3rem, 6vw, 4.5rem);
-    line-height: 1.1;
-    letter-spacing: -0.03em;
-    margin-bottom: 1.5rem;
-    font-weight: 700;
-  }
-
-  .portrait-split {
-    display: flex;
-    flex-direction: column;
-    gap: 4rem;
-    margin-bottom: 6rem;
-  }
-
-  @media (min-width: 860px) {
-    .portrait-split {
-      flex-direction: row;
-      align-items: flex-start;
-    }
-
-    .portrait-sidebar {
-      flex: 1;
-      position: sticky;
-      top: 2rem;
-    }
-
-    .portrait-main {
-      flex: 1.5;
-    }
-  }
-
-  .portrait-image-wrapper {
-    background: var(--card);
-    border: 1px solid var(--border);
-    padding: 1rem;
-    margin-bottom: 1.5rem;
-  }
-
-  .portrait-image-wrapper img {
-    width: 100%;
-    height: auto;
-    display: block;
-    object-fit: cover;
-  }
-
-  .portrait-caption {
-    font-size: 0.95rem;
-    color: var(--muted);
-    line-height: 1.6;
-    border-left: 3px solid var(--fg);
-    padding-left: 1rem;
-    margin-top: 1.5rem;
-  }
-
-  .content-block {
-    margin-bottom: 4rem;
-  }
-
-  .content-block h2 {
-    font-size: 2rem;
-    margin-bottom: 1.5rem;
-    font-weight: 600;
-    border-bottom: 1px solid var(--border);
-    padding-bottom: 0.5rem;
-  }
-
-  .content-block p {
-    font-size: 1.1rem;
-    line-height: 1.7;
-    margin-bottom: 1.25rem;
-    color: var(--muted);
-  }
-
-  .philosophical-callout {
-    border-left: 4px solid var(--fg);
-    padding-left: 1.5rem;
-    font-style: italic;
-    margin: 2.5rem 0;
-    font-size: 1.35rem;
-    color: var(--fg);
-    font-weight: 500;
-    line-height: 1.5;
-  }
-
-  /* Commissioned work: image sits on top of a catalogue placard */
-  .commission-figure {
-    margin: 2rem 0 0;
-  }
-
-  .commission-figure .portrait-image-wrapper {
-    margin-bottom: 0;
-  }
-
-  .commission-placard {
-    display: grid;
-    grid-template-columns: max-content 1fr;
-    gap: 0.4rem 1.5rem;
-    margin: 0;
-    padding: 1.25rem 1.5rem;
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-top: 0;
-    font-size: 0.95rem;
-    line-height: 1.5;
-  }
-
-  .commission-placard dt {
-    color: var(--muted);
-  }
-
-  .commission-placard dd {
-    margin: 0;
-    color: var(--fg);
-  }
-
-  /* Byzantine method: four stages of one portrait, in sequence */
-  .stage-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 1.5rem;
-    margin: 2rem 0 2.5rem;
-  }
-
-  .stage-figure {
-    margin: 0;
-  }
-
-  .stage-figure img {
-    width: 100%;
-    height: auto;
-    display: block;
-    border: 1px solid var(--border);
-  }
-
-  .stage-figure figcaption {
-    margin-top: 0.6rem;
-    font-size: 0.9rem;
-    line-height: 1.5;
-    color: var(--muted);
-  }
-
-  .stage-figure figcaption strong {
-    display: block;
-    color: var(--fg);
-  }
-
-  .requirements-grid {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 1.5rem;
-  }
-
-  @media (min-width: 640px) {
-    .requirements-grid {
-      grid-template-columns: 1fr 1fr;
-    }
-  }
-
-  .req-card {
-    background: var(--card);
-    padding: 2rem;
-    border: 1px solid var(--border);
-  }
-
-  .req-card h3 {
-    font-size: 1.1rem;
-    margin-bottom: 0.75rem;
-    color: var(--fg);
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-  }
-
-  .req-card p {
-    font-size: 0.95rem;
-    margin: 0;
-    color: var(--muted);
-    line-height: 1.6;
-  }
-
-  .portrait-cta-box {
-    background: var(--card);
-    padding: 3rem;
-    border: 1px solid var(--border);
-    text-align: center;
-    margin-top: 2rem;
-  }
-</style>
 <section class="portrait-hero wrapper">
-  <span class="tag" style="text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.85rem; font-weight: 600;">Commissions</span>
+  <span class="tag eyebrow-tag">Commissions</span>
   <h1 class="portrait-title">Likeness, Gravity, and a Pulse.</h1>
-  <p class="lede muted" style="font-size: 1.25rem; max-width: 700px; line-height: 1.6;"> I accept a limited number of portrait commissions in acrylic. The aim is a work with believable structure, clear presence, disciplined color, and enough painterly life to keep the result from feeling embalmed. </p>
+  <p class="lede muted lede--wide"> I accept a limited number of portrait commissions in acrylic. The aim is a work with believable structure, clear presence, disciplined color, and enough painterly life to keep the result from feeling embalmed. </p>
 </section>
 <section class="wrapper portrait-split">
   <aside class="portrait-sidebar">
@@ -284,7 +89,7 @@ og_image: /assets/images/self-portrait-commission-demo.webp
     <div class="portrait-cta-box">
       <h2 style="font-size: 2rem; margin-bottom: 1rem;">Begin the Commission</h2>
       <p class="muted" style="margin-bottom: 2rem;"> Common formats include 11×14, 12×16, and 16×20 on cradled panel or canvas. If you have your reference photos and details ready, let us begin the conversation. </p>
-      <a class="btn" href="{{ '/contact.html' | relative_url }}" style="padding: 1.25rem 2.5rem; text-transform: uppercase; letter-spacing: 0.05em; width: 100%; justify-content: center;"> Open the Inquiry Engine </a>
+      <a class="btn btn--lg btn--block" href="{{ '/contact.html' | relative_url }}"> Open the Inquiry Engine </a>
       <p class="muted" style="font-size: 0.85rem; margin-top: 1rem;"> *Select "Portraiture" from the dropdown menu on the contact form. </p>
     </div>
   </main>
