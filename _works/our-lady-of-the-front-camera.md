@@ -14,6 +14,7 @@ price: "$425"
 price_usd: 425
 size: "12×12×2.5 in"
 medium: "Acrylic on Da Vinci panel"
+finish: "Soluvar Matte varnish"
 inventory_id: "RGA-OLFC-2026-01"
 
 image: /assets/images/robert_grantham_our_lady_of_the_front_camera_1.jpg
@@ -30,4 +31,4 @@ description: "Our Lady of the Front Camera, a 12×12 inch original Byzantine-sty
 
 A half-length icon of the Virgin and Child on a gold ground inside a painted chain border, inscribed ΜΡ ΘΥ and IC XC. The Virgin, in an ultramarine maphorion trimmed with gold, looks out at the viewer. The Child, cheek to cheek with her in the Eleousa pose, holds up a black smartphone for a selfie, her open hand beneath him.
 
-Painted in acrylic on a deep Da Vinci panel.
+Painted in acrylic on a deep Da Vinci panel and finished with Soluvar matte varnish.
