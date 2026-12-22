@@ -8,8 +8,8 @@ pdf: /assets/docs/Robert_Grantham_Art_Catalog_2025-2026.pdf
 pdf_size: "6 MB"
 pdf_label: "Robert_Grantham_Art_Catalog_2025-2026.pdf"
 cover: /assets/images/catalog-cover.jpg
-plates: 24
-pages: 18
+plates: 25
+pages: 19
 sections:
   - name: "Conjunctions"
     blurb: "Acrylic and mixed-media abstractions organized around orbs, haloes, and alignments."
@@ -140,7 +140,7 @@ sections:
 
   - name: "Independent Works"
     blurb: "Work outside the named series: icons, a whale, and square horizon paintings."
-    plates: "15–22"
+    plates: "15–23"
     works:
       - plate: 15
         title: "Virgin Mary"
@@ -199,22 +199,31 @@ sections:
         title: "Our Lady of the Front Camera"
         year: 2026
         size: "12 × 12 × 2.5 in"
-        medium: "Acrylic on Da Vinci panel"
+        medium: "Acrylic on Da Vinci panel, Soluvar matte varnish"
         inventory_id: "RGA-OLFC-2026-01"
         status: "Available"
         url: /portfolio/our-lady-of-the-front-camera/
+      - plate: 23
+        title: "Saint Javelin"
+        year: 2026
+        size: "24 × 30 × 1.5 in"
+        orientation: "portrait"
+        medium: "Acrylic on canvas, Soluvar matte varnish"
+        inventory_id: "RGA-SJ-2026-01"
+        status: "Available"
+        url: /portfolio/saint-javelin/
 
   - name: "Lettering & Works on Paper"
     blurb: "Where the practice began: blackletter, wildstyle, and calligraffiti on paper."
-    plates: "23–24"
+    plates: "24–25"
     works:
-      - plate: 23
+      - plate: 24
         title: "In Love"
         year: 2025
         size: "8 × 11 in"
         medium: "Acrylic and ink on paper"
         status: "Private collection"
-      - plate: 24
+      - plate: 25
         title: "Have Hope"
         year: 2025
         size: "8 × 11 in"
