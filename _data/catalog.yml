@@ -5,10 +5,10 @@
 # number of keys when the field is missing, which is how a stray "4" appeared.
 edition: "December 2026"
 pdf: /assets/docs/Robert_Grantham_Art_Catalog_2025-2026.pdf
-pdf_size: "5 MB"
+pdf_size: "6 MB"
 pdf_label: "Robert_Grantham_Art_Catalog_2025-2026.pdf"
 cover: /assets/images/catalog-cover.jpg
-plates: 23
+plates: 24
 pages: 18
 sections:
   - name: "Conjunctions"
@@ -140,7 +140,7 @@ sections:
 
   - name: "Independent Works"
     blurb: "Work outside the named series: icons, a whale, and square horizon paintings."
-    plates: "15–21"
+    plates: "15–22"
     works:
       - plate: 15
         title: "Virgin Mary"
@@ -195,18 +195,26 @@ sections:
         medium: "Acrylic on Da Vinci panel, Liquitex matte varnish"
         inventory_id: "RGA-OLPD-2026-01"
         status: "Private collection"
+      - plate: 22
+        title: "Our Lady of the Front Camera"
+        year: 2026
+        size: "12 × 12 × 2.5 in"
+        medium: "Acrylic on Da Vinci panel"
+        inventory_id: "RGA-OLFC-2026-01"
+        status: "Available"
+        url: /portfolio/our-lady-of-the-front-camera/
 
   - name: "Lettering & Works on Paper"
     blurb: "Where the practice began: blackletter, wildstyle, and calligraffiti on paper."
-    plates: "22–23"
+    plates: "23–24"
     works:
-      - plate: 22
+      - plate: 23
         title: "In Love"
         year: 2025
         size: "8 × 11 in"
         medium: "Acrylic and ink on paper"
         status: "Private collection"
-      - plate: 23
+      - plate: 24
         title: "Have Hope"
         year: 2025
         size: "8 × 11 in"
