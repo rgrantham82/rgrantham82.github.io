@@ -8,7 +8,7 @@ pdf: /assets/docs/Robert_Grantham_Art_Catalog_2025-2026.pdf
 pdf_size: "6 MB"
 pdf_label: "Robert_Grantham_Art_Catalog_2025-2026.pdf"
 cover: /assets/images/catalog-cover.jpg
-plates: 25
+plates: 26
 pages: 19
 sections:
   - name: "Conjunctions"
@@ -140,7 +140,7 @@ sections:
 
   - name: "Independent Works"
     blurb: "Work outside the named series: icons, a whale, and square horizon paintings."
-    plates: "15–23"
+    plates: "15–24"
     works:
       - plate: 15
         title: "Virgin Mary"
@@ -212,18 +212,25 @@ sections:
         inventory_id: "RGA-SJ-2026-01"
         status: "Available"
         url: /portfolio/saint-javelin/
+      - plate: 24
+        title: "Heat Signal"
+        year: 2026
+        size: "8 × 8 × 1.5 in"
+        medium: "Acrylic on canvas, matte varnish"
+        inventory_id: "RGA-HS-2026-01"
+        status: "Private collection"
 
   - name: "Lettering & Works on Paper"
     blurb: "Where the practice began: blackletter, wildstyle, and calligraffiti on paper."
-    plates: "24–25"
+    plates: "25–26"
     works:
-      - plate: 24
+      - plate: 25
         title: "In Love"
         year: 2025
         size: "8 × 11 in"
         medium: "Acrylic and ink on paper"
         status: "Private collection"
-      - plate: 25
+      - plate: 26
         title: "Have Hope"
         year: 2025
         size: "8 × 11 in"
