@@ -1,0 +1,5 @@
+{%- comment -%} Formats a whole-dollar amount with a thousands comma: {% include money.html amount=1125 %} -> $1,125 {%- endcomment -%}
+{%- assign m = include.amount -%}
+{%- assign thousands = m | divided_by: 1000 -%}
+{%- assign rest = m | modulo: 1000 | prepend: "00" | slice: -3, 3 -%}
+${% if thousands > 0 %}{{ thousands }},{{ rest }}{% else %}{{ m }}{% endif %}
