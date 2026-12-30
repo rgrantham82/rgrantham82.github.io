@@ -166,6 +166,20 @@ new_size_rule: >-
   For a size not on the ladder, add width and height in inches, multiply by
   $17.25, and round to a clean figure in line with the neighboring rungs.
 
+# Portrait commission rates, shown on /portraiture.html (added 2026-12-29).
+# One person = the ladder price for that size plus a 25% commission premium
+# (made to order), rounded to the nearest $25. Each additional person adds
+# half the one-person portrait rate, rounded to the nearest $25. Available
+# originals keep the plain ladder price. The page computes everything from
+# the ladder, so changing a ladder price changes the portrait table too.
+portrait_commissions:
+  premium_pct: 125                 # portrait = ladder price × 125%; chosen by Robert 2026-12-29
+  sizes: ["8×10", "9×12", "11×14", "12×12", "12×16", "14×18", "16×20", "18×24", "20×24", "24×30"]
+  additional_person_rate: 0.5      # documentation only; the page uses (portrait rate + 25) / 50 × 25
+  two_person_sizes: ["12×16", "14×18", "16×20", "18×24", "20×24", "24×30"]   # smaller sizes: one face only
+  deposit: 0.5                     # matches commissions.html
+  timeline: roughly four to eight weeks after the deposit
+
 exceptions: []   # Red Shore's former $1,400 Saatchi figure included shipping; its artwork price is $1,000.
 
 venues:
