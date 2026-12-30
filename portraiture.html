@@ -13,6 +13,7 @@ og_image: /assets/images/self-portrait-commission-demo.webp
   <span class="tag eyebrow-tag">Commissions</span>
   <h1 class="portrait-title">Likeness, Gravity, and a Pulse.</h1>
   <p class="lede muted lede--wide"> I accept a limited number of portrait commissions in acrylic. The aim is a work with believable structure, clear presence, disciplined color, and enough painterly life to keep the result from feeling embalmed. </p>
+  <p class="portrait-rate-jump"><a href="#rates">See commission rates by size</a></p>
 </section>
 <section class="wrapper portrait-split">
   <aside class="portrait-sidebar">
@@ -64,6 +65,46 @@ og_image: /assets/images/self-portrait-commission-demo.webp
       <p> The tradition worked in egg tempera on gessoed panel. I work in acrylic, and I will not pretend the two are the same. What carries over is the logic: translucent layers, a face that seems lit from within rather than from the side, and no fussing over detail until the structure underneath is sound. </p>
       <p> For a client, that means two practical things. A portrait built in layers cannot be rushed, which is why I ask for the real deadline up front. And the layering is where the depth comes from: the dark underpainting gives the face its weight, and the lights placed over it give it life. </p>
     </div>
+    <div class="content-block" id="rates">
+      <h2>Commission Rates</h2>
+      <p> Portraits are priced by size, so you can know the number before you write. Because a portrait is made to order, from your references and with your input along the way, it runs a quarter more than an available painting of the same size. Rates cover a head-and-shoulders or bust portrait in acrylic on canvas or cradled panel, with a simple or toned background. </p>
+      {%- assign pc = site.data.pricing.portrait_commissions -%}
+      <div class="rate-table-wrap">
+        <table class="rate-table">
+          <caption>Portrait commission rates by size, in US dollars</caption>
+          <thead>
+            <tr>
+              <th scope="col">Size (in.)</th>
+              <th scope="col">One person</th>
+              <th scope="col">Two people</th>
+            </tr>
+          </thead>
+          <tbody>
+            {%- for s in pc.sizes -%}
+            {%- assign rung = site.data.pricing.ladder | where: "size", s | first -%}
+            {%- if rung -%}
+            {%- comment -%} portrait = ladder price × 1.25, rounded to the nearest $25 {%- endcomment -%}
+            {%- assign one = rung.price | times: pc.premium_pct | plus: 1250 | divided_by: 2500 | times: 25 -%}
+            {%- assign extra = one | plus: 25 | divided_by: 50 | times: 25 -%}
+            {%- assign two = one | plus: extra -%}
+            <tr>
+              <th scope="row">{{ s }}</th>
+              <td>{% include money.html amount=one %}</td>
+              <td>{% if pc.two_person_sizes contains s %}{% include money.html amount=two %}{% else %}<span class="rate-na" title="Too small for two faces">—</span>{% endif %}</td>
+            </tr>
+            {%- endif -%}
+            {%- endfor -%}
+          </tbody>
+        </table>
+      </div>
+      <ul class="rate-notes">
+        <li><strong>Each additional person</strong> adds half the one-person rate. Three or more people start at 16×20.</li>
+        <li><strong>Memorial portraits</strong> from older or imperfect photographs are welcome. I will tell you honestly whether the reference can carry the likeness.</li>
+        <li><strong>Quoted separately:</strong> full-figure work, detailed settings, gold leaf, and sizes larger than 24×30.</li>
+        <li><strong>Included:</strong> certificate of authenticity, and delivery and hanging in Austin. Shipping is quoted for the finished piece. Texas sales tax is added to the rate.</li>
+        <li><strong>Deposit and timeline:</strong> a 50% non-refundable deposit reserves your place; most portraits take {{ pc.timeline | default: "roughly four to eight weeks after the deposit" }}. See <a href="{{ '/commissions.html' | relative_url }}">how commissions work</a>.</li>
+      </ul>
+    </div>
     <div class="content-block">
       <h2>The Rules of Engagement</h2>
       <p>To ensure the final piece lives up to both of our expectations, I require a few things straight out of the gate.</p>
@@ -88,7 +129,7 @@ og_image: /assets/images/self-portrait-commission-demo.webp
     </div>
     <div class="portrait-cta-box">
       <h2 style="font-size: 2rem; margin-bottom: 1rem;">Begin the Commission</h2>
-      <p class="muted" style="margin-bottom: 2rem;"> Common formats include 11×14, 12×16, and 16×20 on cradled panel or canvas. If you have your reference photos and details ready, let us begin the conversation. </p>
+      <p class="muted" style="margin-bottom: 2rem;"> Common formats include 11×14, 12×16, and 16×20 on cradled panel or canvas; see the <a href="#rates">rates above</a>. If you have your reference photos and details ready, let us begin the conversation. </p>
       <a class="btn btn--lg btn--block" href="{{ '/contact.html' | relative_url }}"> Open the Inquiry Engine </a>
       <p class="muted" style="font-size: 0.85rem; margin-top: 1rem;"> *Select "Portraiture" from the dropdown menu on the contact form. </p>
     </div>
