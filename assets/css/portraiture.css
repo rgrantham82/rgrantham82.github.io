@@ -195,3 +195,79 @@
   text-align: center;
   margin-top: calc(var(--header-height) + 1.5rem);
 }
+
+/* Commission rates by size (added 2026-12-29) */
+#rates {
+  scroll-margin-top: calc(var(--header-height) + 1.5rem);
+}
+
+.portrait-rate-jump {
+  margin-top: 1rem;
+  font-weight: 600;
+}
+
+.rate-table-wrap {
+  overflow-x: auto;
+  margin: 2rem 0 1.5rem;
+  border: 1px solid var(--border);
+  background: var(--card);
+}
+
+.rate-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.rate-table caption {
+  caption-side: top;
+  text-align: left;
+  padding: 1rem 1.25rem 0.5rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.rate-table th,
+.rate-table td {
+  padding: 0.7rem 1.25rem;
+  text-align: right;
+  border-top: 1px solid var(--border);
+  color: var(--fg);
+}
+
+.rate-table th:first-child {
+  text-align: left;
+}
+
+.rate-table thead th {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.rate-table tbody th {
+  font-weight: 600;
+}
+
+.rate-na {
+  color: var(--muted);
+}
+
+.rate-notes {
+  margin: 0 0 1.25rem;
+  padding-left: 1.25rem;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.rate-notes li {
+  margin-bottom: 0.6rem;
+}
+
+.rate-notes strong {
+  color: var(--fg);
+}
