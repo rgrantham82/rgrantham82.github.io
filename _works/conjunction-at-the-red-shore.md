@@ -23,7 +23,7 @@ image_w: 1600
 image_h: 1333
 alt: "Conjunction at the Red Shore — abstract acrylic painting with circular bodies crossing warm red and yellow fields above a deep blue shore"
 
-note: "Unique original. Current revised state documented July 2026. COA included. Price includes Austin delivery and hanging. Three-payment plan available. Shipping quoted separately."
+note: "Unique original. Current revised state documented July 2026. COA included. Price includes Austin delivery and hanging. Installment plan of up to four months possible, case by case. Shipping quoted separately."
 permalink: /portfolio/conjunction-at-the-red-shore/
 description: "Conjunction at the Red Shore — a 20×24×1.5 inch original acrylic painting from Robert Grantham's Conjunctions series. $750. Available."
 ---

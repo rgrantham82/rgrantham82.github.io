@@ -24,7 +24,7 @@ image_w: 1200
 image_h: 1200
 alt: "Our Lady of the Front Camera, square Byzantine-style icon in acrylic on panel: the Virgin in a blue mantle with gold trim and the Christ Child cheek to cheek on a gold ground inside a painted chain border, the Child holding up a black smartphone for a selfie"
 
-note: "Unique original. COA included. Price includes Austin delivery and hanging. Three-payment plan available. Shipping quoted separately."
+note: "Unique original. COA included. Price includes Austin delivery and hanging. Installment plan of up to four months possible, case by case. Shipping quoted separately."
 permalink: /portfolio/our-lady-of-the-front-camera/
 description: "Our Lady of the Front Camera, a 12×12 inch original Byzantine-style icon in acrylic on Da Vinci panel by Robert Grantham. $425. Available."
 ---

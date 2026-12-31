@@ -24,7 +24,7 @@ image_w: 1600
 image_h: 1600
 alt: "Magnolia Canticle, No. 3 — abstract acrylic painting with calligraphic structure and layered fields of color."
 
-note: "Unique original. COA included. Price includes Austin delivery and hanging. Three-payment plan available. Shipping quoted separately."
+note: "Unique original. COA included. Price includes Austin delivery and hanging. Installment plan of up to four months possible, case by case. Shipping quoted separately."
 permalink: /portfolio/magnolia-canticle-no-3/
 description: "Magnolia Canticle, No. 3 — 16×20×1.5 acrylic on canvas by Robert Grantham. A layered, calligraphic abstraction rooted in resilience and hand-written presence. $625. Available."
 ---

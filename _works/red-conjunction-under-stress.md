@@ -23,7 +23,7 @@ image_w: 950
 image_h: 950
 alt: "Red Conjunction under Stress, square abstract acrylic painting with sweeping blue arcs on a red ground beneath a broad mass of tan-gold impasto, and three teal orbs"
 
-note: "Unique original. COA included. Price includes Austin delivery and hanging. Three-payment plan available. Shipping quoted separately."
+note: "Unique original. COA included. Price includes Austin delivery and hanging. Installment plan of up to four months possible, case by case. Shipping quoted separately."
 permalink: /portfolio/red-conjunction-under-stress/
 description: "Red Conjunction under Stress, a 12×12×1.5 inch original acrylic painting from Robert Grantham's Conjunctions series. $425. Available."
 ---

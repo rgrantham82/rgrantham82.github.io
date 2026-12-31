@@ -24,7 +24,7 @@ image_w: 1600
 image_h: 1333
 alt: "Conjunction with the Black Sun — abstract acrylic painting with a blue-rimmed black orb, luminous blue body, orange-red forms, and gold passages"
 
-note: "Unique original. Revised studio state documented July 2026. COA included. Price includes Austin delivery and hanging. Three-payment plan available. Shipping quoted separately."
+note: "Unique original. Revised studio state documented July 2026. COA included. Price includes Austin delivery and hanging. Installment plan of up to four months possible, case by case. Shipping quoted separately."
 permalink: /portfolio/conjunction-with-the-black-sun/
 description: "Conjunction of the Black Sun — a 20×24×1.5 inch original acrylic painting from Robert Grantham's Conjunctions series. $750. Available."
 ---

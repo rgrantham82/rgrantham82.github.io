@@ -23,7 +23,7 @@ image_w: 1280
 image_h: 1600
 alt: "Aurum Rising — acrylic on canvas with a luminous gold seam against dark fields"
 
-note: "Unique original. COA included. Price includes Austin delivery and hanging. Three-payment plan available. Shipping quoted separately."
+note: "Unique original. COA included. Price includes Austin delivery and hanging. Installment plan of up to four months possible, case by case. Shipping quoted separately."
 permalink: /portfolio/aurum-rising/
 description: "Aurum Rising — a 24×30×1.5 inch original acrylic painting by Austin artist Robert Grantham. $925. Available."
 ---

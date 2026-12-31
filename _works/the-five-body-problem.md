@@ -24,7 +24,7 @@ image_w: 925
 image_h: 925
 alt: "The Five Body Problem, square abstract acrylic painting on panel with a looping golden-orange band dividing a red field from a deep blue field, and five dark highlighted orbs, three of them linked by thin yellow lines"
 
-note: "Unique original. COA included. Price includes Austin delivery and hanging. Three-payment plan available. Shipping quoted separately."
+note: "Unique original. COA included. Price includes Austin delivery and hanging. Installment plan of up to four months possible, case by case. Shipping quoted separately."
 permalink: /portfolio/the-five-body-problem/
 description: "The Five Body Problem, a 10×10 inch original acrylic painting on Da Vinci panel from Robert Grantham's Conjunctions series. $350. Available."
 ---

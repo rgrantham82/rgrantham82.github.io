@@ -24,7 +24,7 @@ image_w: 1200
 image_h: 1600
 alt: "Conjunction at the Golden Passage — vertical abstract acrylic painting with dark circular bodies, blue fields, a red upper form, and a broad golden passage"
 
-note: "Unique original. COA included. Price includes Austin delivery and hanging. Three-payment plan available. Shipping quoted separately."
+note: "Unique original. COA included. Price includes Austin delivery and hanging. Installment plan of up to four months possible, case by case. Shipping quoted separately."
 permalink: /portfolio/conjunction-at-the-golden-passage/
 description: "Conjunction at the Golden Passage — a 16×20×1.5 inch original acrylic painting on recycled-PET canvas from Robert Grantham's Conjunctions series. $625. Available."
 ---
