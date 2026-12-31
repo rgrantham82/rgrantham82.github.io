@@ -528,3 +528,18 @@
   border: 1px solid var(--border);
   margin-bottom: 4rem;
 }
+
+/* Commission rates (added 2026-12-30; same look as the Portraiture rate table) */
+.commission-rates{padding:0 0 clamp(3rem,7vw,6rem);scroll-margin-top:calc(var(--header-height) + 1.5rem)}
+.commission-rates>p{max-width:46rem}
+.commission-rate-jump{margin:1rem 0;font-weight:600}
+.commission-rates .rate-table-wrap{overflow-x:auto;margin:2rem 0 1.5rem;border:1px solid var(--border);background:var(--card);max-width:32rem}
+.commission-rates .rate-table{width:100%;border-collapse:collapse;font-size:1rem;font-variant-numeric:tabular-nums}
+.commission-rates .rate-table caption{caption-side:top;text-align:left;padding:1rem 1.25rem .5rem;font-size:.9rem;color:var(--muted)}
+.commission-rates .rate-table th,.commission-rates .rate-table td{padding:.7rem 1.25rem;text-align:right;border-top:1px solid var(--border);color:var(--fg)}
+.commission-rates .rate-table th:first-child{text-align:left}
+.commission-rates .rate-table thead th{font-size:.8rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:700}
+.commission-rates .rate-table tbody th{font-weight:600}
+.commission-rates .rate-notes{margin:0 0 1.25rem;padding-left:1.25rem;color:var(--muted);font-size:1rem;line-height:1.6;max-width:46rem}
+.commission-rates .rate-notes li{margin-bottom:.6rem}
+.commission-rates .rate-notes strong{color:var(--fg)}
