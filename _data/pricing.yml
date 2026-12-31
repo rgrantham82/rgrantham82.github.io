@@ -25,7 +25,7 @@ currency: USD
 depth_in: 1.5          # every rung assumes 1.5 in cradled or stretched depth
 includes: >-
   Certificate of authenticity, Austin delivery and hanging. Shipping quoted
-  separately. Three-payment plan available on works over $500.
+  separately. Installment plans of up to four months on originals, case by case.
 sales_tax:
   austin_combined_rate: 0.0825   # 6.25% state, 1% city, 1% Capital Metro; checked 2026-09-16
   note: Tax is added to the listed price, not included in it.
