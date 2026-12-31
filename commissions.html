@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Commissions
-description: "Commission an original abstract acrylic painting from Austin artist Robert Grantham. Review the process, timeline, deposit, and delivery information."
+description: "Commission an original acrylic painting from Austin artist Robert Grantham. Rates by size, plus the process, timeline, deposit, and delivery."
 css: /assets/css/page.css
 permalink: /commissions.html
 ---
@@ -21,6 +21,7 @@ permalink: /commissions.html
     <p class="muted">
       Commissions are developed from the visual language of my existing work rather than copied from another artist or manufactured to match a sofa cushion with military obedience. The goal is a work that belongs in your space and still belongs to my practice.
     </p>
+    <p class="commission-rate-jump"><a href="#rates">See commission rates by size</a></p>
     <a class="btn" href="{{ '/contact.html' | relative_url }}">Start an inquiry</a>
   </div>
 
@@ -46,9 +47,47 @@ permalink: /commissions.html
     <article class="step-card">
       <div class="step-number">04</div>
       <h3 class="step-title">Approval and delivery</h3>
-      <p class="muted">After final photographs and approval, the remaining balance is due. The work is finished, documented, and prepared for Austin pickup, arranged local delivery, or shipping quoted for the specific piece.</p>
+      <p class="muted">After final photographs and approval, the remaining balance is due. The work is finished, documented, and delivered and hung in Austin, or packed and shipped at a rate quoted for the specific piece.</p>
     </article>
   </div>
+</section>
+
+<section class="wrapper commission-rates" id="rates">
+  <h2>Commission rates</h2>
+  <p class="muted">
+    Commissions are priced by size, so you can know the number before you write. Because a commission is made to order, around your space and with your input along the way, it runs a quarter more than an available painting of the same size. If one of my <a href="{{ '/portfolio/' | relative_url }}">available paintings</a> already fits the wall, it costs less and can hang next week.
+  </p>
+  {%- assign cc = site.data.pricing.painting_commissions -%}
+  <div class="rate-table-wrap">
+    <table class="rate-table">
+      <caption>Painting commission rates by size, in US dollars</caption>
+      <thead>
+        <tr>
+          <th scope="col">Size (in.)</th>
+          <th scope="col">Commission</th>
+        </tr>
+      </thead>
+      <tbody>
+        {%- for s in cc.sizes -%}
+        {%- assign rung = site.data.pricing.ladder | where: "size", s | first -%}
+        {%- if rung -%}
+        {%- comment -%} commission = ladder price × premium, rounded to the nearest $25 {%- endcomment -%}
+        {%- assign rate = rung.price | times: cc.premium_pct | plus: 1250 | divided_by: 2500 | times: 25 -%}
+        <tr>
+          <th scope="row">{{ s }}</th>
+          <td>{% include money.html amount=rate %}</td>
+        </tr>
+        {%- endif -%}
+        {%- endfor -%}
+      </tbody>
+    </table>
+  </div>
+  <ul class="rate-notes">
+    <li><strong>Rates cover</strong> an original acrylic painting on stretched canvas or cradled panel, about 1.5 in. deep, varnished and ready to hang.</li>
+    <li><strong>Portraits</strong> have their own rates by size and number of people. See <a href="{{ '/portraiture.html#rates' | relative_url }}">portrait commission rates</a>.</li>
+    <li><strong>Quoted separately:</strong> sizes larger than 36×48, diptychs and series, gold leaf, and unusual surfaces.</li>
+    <li><strong>Included:</strong> certificate of authenticity, and delivery and hanging in Austin. Shipping is quoted for the finished piece. Texas sales tax is added to the rate.</li>
+  </ul>
 </section>
 
 <section class="faq-section">
@@ -72,7 +111,7 @@ permalink: /commissions.html
 
     <div class="faq-item">
       <h3>How is delivery or shipping handled?</h3>
-      <p class="muted">Austin pickup is preferred. Local delivery may be arranged depending on size and location. Shipping is evaluated case by case after the finished dimensions, weight, destination, and packing requirements are known.</p>
+      <p class="muted">Delivery and hanging in Austin are included. Pickup from the studio is fine if you prefer it. Shipping is quoted case by case once the finished dimensions, weight, destination, and packing requirements are known.</p>
     </div>
   </div>
 </section>
