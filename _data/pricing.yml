@@ -180,6 +180,12 @@ portrait_commissions:
   deposit: 0.5                     # matches commissions.html
   timeline: roughly four to eight weeks after the deposit
 
+painting_commissions:
+  premium_pct: 125                 # commission = ladder price × 125%, rounded to $25; same premium as portraits (Robert chose 25% on 2026-12-29)
+  sizes: ["8×10", "10×10", "12×12", "11×14", "12×16", "14×18", "16×20", "20×20", "18×24", "20×24", "24×24", "24×30", "24×36", "30×30", "30×40", "36×36", "36×48"]
+  deposit: 0.5                     # matches commissions.html
+  timeline: roughly four to eight weeks after the deposit
+
 exceptions: []   # Red Shore's former $1,400 Saatchi figure included shipping; its artwork price is $1,000.
 
 venues:
